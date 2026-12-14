@@ -1,0 +1,7 @@
+{
+  "name": "fiscal-br-mcp",
+  "main": "worker.js",
+  "compatibility_date": "2026-01-01",
+  "build": {"command": "bun run build"},
+  "vars": {"UF_PADRAO":"RO"}
+}
