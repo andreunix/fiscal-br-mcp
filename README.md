@@ -8,6 +8,10 @@ Base de conhecimento fiscal brasileira para agentes de IA. Markdown interligado,
 
 O botão exige que o repositório acima esteja publicado. Se usar outro endereço, ajuste o link antes de implantar.
 
+## Como usar o MCP
+
+[Baixe a demonstração](https://github.com/andreunix/fiscal-br-mcp/raw/refs/heads/main/demo.html) e abra o HTML no navegador. Em **Como usar o MCP**, copie o endereço de exemplo, o cabeçalho e a mensagem para o agente. A prévia contém uma cópia local dos dois documentos e não testa sua implantação remota.
+
 ## Instância individual
 
 1. Crie uma cópia na sua conta Cloudflare com o botão ou instale Bun 1.4.5 e rode `bun install`, `bun test` e `bun run deploy`.
@@ -22,3 +26,11 @@ Adicione arquivos em docs com nomes em minúsculas, números e hífens. Use link
 O exemplo dispensa D1 e R2. Para bases maiores, planeje dividir o índice por UF e armazenar os documentos em R2. Cada cópia tem seus próprios custos e exige atualização independente. Não inclua dados pessoais ou segredos na base pública.
 
 Licença de distribuição pendente de escolha pelo mantenedor.
+
+## Teste no agente
+
+> Busque o NCM 3815.12.10 no FiscalBR. Leia o primeiro documento e siga o link até a fonte. Informe se os dados já foram validados.
+
+O resultado de exemplo é Catalisadores → Fontes oficiais → Portal Único Siscomex. Os registros não têm validação fiscal.
+
+Se receber HTTP 401, confira o cabeçalho Bearer. Para 503, confira se o segredo possui pelo menos 32 caracteres. Abrir /mcp no navegador envia GET e pode devolver 405 porque o servidor aceita POST.
