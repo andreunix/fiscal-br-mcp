@@ -1,0 +1,133 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FiscalBR MCP · Consulta fiscal</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#172941;background:#f4f6fa;--blue:#244fcb;--line:#e1e6ee}button,input{font:inherit;color:inherit}button,a{cursor:pointer}button{background:none;border:0;padding:0}a{color:inherit;text-decoration:none}button:hover,a:hover{filter:brightness(.85);text-decoration:underline}svg{vertical-align:middle;flex-shrink:0}header{background:#102449;color:white;position:relative;overflow:hidden}.wrap{width:min(1100px,91%);margin:auto;position:relative}nav,.row,.brand,.action,form,footer,.top{display:flex;align-items:center;gap:12px}nav{height:74px;border-bottom:1px solid #ffffff26;gap:30px;font-size:14px}.brand{font-size:22px;font-weight:720;letter-spacing:-1px;margin-right:auto;gap:9px}.brand span{font:12px monospace;letter-spacing:1px;color:#cbef79;border:1px solid #cbef7950;padding:3px 6px;border-radius:5px}.art{mask-image:linear-gradient(90deg,transparent,#000 42%);position:absolute;right:-70px;bottom:-40px;opacity:.55;pointer-events:none}.hero{padding:38px 0 46px}.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.6px;color:#c3ef75}.hero h1{margin:7px 0 22px;font-size:clamp(30px,4vw,43px);letter-spacing:-1.7px;font-weight:620;line-height:1.2}form{background:white;border-radius:12px;padding:7px 7px 7px 18px;color:#66738b;max-width:825px;box-shadow:0 8px 20px #0002}input{min-width:0;flex:1;border:none;color:#112345;font-size:17px;outline:none}form:focus-within{box-shadow:0 0 0 3px #a3b5ec}form button[type=submit]{background:#c8f481;color:#12284d;border-radius:8px;padding:13px 28px;font-weight:700}.hints{margin-top:16px;font-size:13px;color:#bccbe6;display:flex;gap:14px;flex-wrap:wrap}.hints button{color:white;border-bottom:1px dotted #ffffff80}.top,footer{justify-content:space-between;color:#66748b;font-size:13px}.top{padding:25px 0 17px}.dot{display:inline-block;background:#15996d;width:7px;height:7px;border-radius:50%;margin-right:6px}.grid{display:grid;grid-template-columns:1.85fr 1fr;gap:22px}article,aside,details{background:white;border:1px solid var(--line);border-radius:15px;box-shadow:0 3px 7px #10244904;min-width:0}article,aside{padding:26px}.tag{background:#eef3ff;color:var(--blue);font-size:12px;font-weight:650;letter-spacing:.5px;padding:5px 10px;border-radius:6px}.code{font:600 17px monospace;letter-spacing:.4px}h2{font-size:30px;letter-spacing:-1px;margin:16px 0 6px}p{color:#596a82;margin:5px 0 20px}h3{margin:0;font-size:17px;letter-spacing:-.4px}.meta{display:flex;border-top:1px solid var(--line);padding-top:20px;gap:45px;margin-top:26px}.meta small,aside small{color:#64738a;display:block;margin-bottom:5px}.action{color:var(--blue);font-weight:600;font-size:14px}.source{margin:19px 0;padding:18px 0;border-block:1px solid var(--line)}.source strong{font-size:16px}aside .action{justify-content:space-between;width:100%}.copy{font-size:13px;color:#536680}.copy svg{margin-right:4px}details{margin-top:20px;font-size:14px}summary{padding:16px 22px;cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:20px;background:#102449;color:#cee2ff;max-height:340px;overflow:auto;margin:0;border-radius:0 0 14px 14px}footer{margin:22px 0 32px}footer a{white-space:nowrap}.empty{grid-column:1/-1}.empty p{margin-bottom:5px}.hint{background:#fff6e5;color:#885a0c;padding:4px 8px;border-radius:5px;font-size:12px}
+@media(max-width:740px){.grid{grid-template-columns:1fr;gap:12px}.hero{padding:25px 0}.art{opacity:.22}nav{height:62px;gap:14px}.brand{font-size:19px}.brand svg{width:26px}nav a{font-size:12px}.hints{gap:10px;font-size:12px}.top{padding:18px 0 12px}article,aside{padding:19px}.meta{gap:24px;font-size:14px;margin-top:16px;padding-top:14px}h2{font-size:25px;margin-top:11px}.code{font-size:15px}form{gap:6px;padding-left:10px}form button[type=submit]{padding:10px 14px}input{font-size:16px}footer{align-items:start;font-size:12px}.source{margin:12px 0;padding:12px 0}.copy{margin-left:auto}.copy span{display:none}details{margin-top:12px}.hero h1{margin-bottom:16px}}
+nav a.active{color:#c8f481;border-bottom:2px solid;padding:9px 0}#guide{padding:32px 0 60px}#guide h1{letter-spacing:-1.2px;font-size:34px;margin:0 0 6px}#guide article{margin:15px 0;padding:22px}#guide h3{margin-bottom:10px}#guide p{margin:8px 0 14px}#guide code{overflow-wrap:anywhere;color:#244fcb}#guide pre{border-radius:9px;font-size:13px;padding:16px}#guide .row{justify-content:space-between;margin:16px 0 6px}#guide button{font-size:13px;color:#244fcb;font-weight:600}#guide .deploy{display:inline-block;background:#244fcb;color:white;padding:10px 16px;border-radius:8px;font-weight:600}body.guide .hero,body.guide main,body.guide .art,body:not(.guide) #guide{display:none}.tools{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.tools button{border:1px solid #cedaf3;padding:8px 14px;border-radius:7px}nav{gap:22px}nav a{font-weight:550}#logs{font-size:14px;color:#244fcb}@media(max-width:600px){nav{gap:12px;flex-wrap:wrap;height:auto;padding:14px 0 10px}.brand{width:100%}nav a{font-size:14px}nav a:last-child{margin-left:auto}#guide h1{font-size:27px}#guide article{padding:16px}#guide pre{font-size:12px}#guide{padding-top:20px}}
+
+.hero{padding:23px 0 27px}.hero h1{font-size:clamp(28px,4vw,36px);margin-bottom:16px}
+#states,#cats{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:15px}
+#states button,#cats button,.pager button{background:white;border:1px solid var(--line);padding:6px 8px;border-radius:7px;font-size:13px;font-weight:600}
+#states button{flex:1;padding:6px 4px}#states .sel,#cats .sel{background:#153365;color:white}#cats button{padding:7px 10px}
+.layout{display:grid;grid-template-columns:1.28fr 1fr;gap:18px;align-items:start}
+#list{padding:0;overflow:hidden}#list button.item{width:100%;text-align:left;display:block;padding:13px 17px;border-bottom:1px solid var(--line);background:white}
+#list button.item:hover,#list button.chosen{background:#edf3ff;box-shadow:inset 4px 0 #244fcb;text-decoration:none}
+.item small{color:#345bb4;font-weight:650}.item div{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.pager{display:flex;justify-content:space-between;align-items:center;padding:12px;font-size:13px}
+button:disabled{opacity:.4;cursor:default}#record{position:sticky;top:10px;max-height:88vh;overflow:auto;overflow-wrap:anywhere}
+#record h2{font-size:21px;letter-spacing:-.4px}#record p{font-size:14px;margin-bottom:10px;white-space:pre-line}
+#record section{border-top:1px solid var(--line);padding:9px 0;font-size:14px}
+#record details{padding:10px;margin:5px 0}#record summary{padding:3px}#record .action{margin:12px 0}
+@media(max-width:740px){.layout{display:flex;flex-direction:column}.layout>*{width:100%}#record{position:static;max-height:none;order:-1}#states{display:grid;grid-template-columns:repeat(7,1fr)}#states button{padding:6px 1px}#cats{flex-wrap:nowrap;overflow:auto;padding-bottom:6px}#cats button{white-space:nowrap}.top{font-size:12px;flex-wrap:wrap}.hero{padding:18px 0}}
+</style>
+<header><svg class="art" width="610" height="355" viewBox="0 0 610 355" aria-hidden="true"><g fill="none" stroke="#628fff" stroke-width=".85" id="waves"></g></svg>
+<div class="wrap"><nav><div class="brand"><svg width="32" height="34" viewBox="0 0 32 34"><path fill="#c8f481" d="M1 8 16 0l15 8-15 8z"/><path fill="#91adff" d="m1 13 15 8 15-8v6l-15 8-15-8z"/><path fill="#fff" d="m1 23 15 8v3L1 27z"/></svg>FiscalBR<span>MCP</span></div><a id="querytab" href="#consulta">Consulta</a><a id="guidetab" href="#mcp">Como usar o MCP</a><a href="https://github.com/andreunix/fiscal-br-mcp" target="_blank" rel="noopener">GitHub <svg width="13" height="13" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M2 12L12 2M3 2H12V11"/></svg></a></nav>
+<div class="hero"><div class="eyebrow">BASE DE REFERÊNCIA  /  BRASIL</div><h1>Consulta fiscal brasileira</h1>
+<form><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input aria-label="NCM, CEST ou descrição" type="search" maxlength="160" value="" placeholder="NCM, CEST ou descrição" required><button type="submit">Buscar</button></form>
+<div class="hints">Experimente <button>3815.12.10</button><button>Catalisadores</button><button>Freio</button></div></div></div></header>
+<main class="wrap"><div class="top"><strong id="status"></strong><span>Consulta local · 27 UFs</span></div><div id="states"></div><div id="cats"></div>
+<div class="layout"><article id="list"></article><aside id="record"></aside></div><footer>Prévia documental. Cobertura parcial por UF. Confira a fonte e a vigência antes de aplicar qualquer regra.</footer></main><section id="guide" class="wrap">
+<h1>Como usar o MCP</h1><p>Conecte um agente à sua própria instância do FiscalBR. O catálogo ampliado desta página funciona offline. O Worker publicado no GitHub ainda tem apenas os dois exemplos abaixo.</p>
+<article><h3>01　Publicar na sua Cloudflare</h3>
+<p>Use o botão abaixo, conecte o GitHub e confira a conta de destino. Defina o segredo <code>MCP_TOKEN</code> com pelo menos 32 caracteres aleatórios. Se o campo não aparecer, cadastre o segredo nas configurações do Worker e publique novamente. Guarde a chave fora do repositório.</p>
+<a class="deploy" target="_blank" rel="noopener" href="https://deploy.workers.cloudflare.com/?url=https://github.com/andreunix/fiscal-br-mcp">Deploy to Cloudflare ↗</a>
+<p>O modelo inclui dois documentos no Worker. Não exige D1 ou R2. O uso é cobrado na conta de quem implanta, conforme o plano.</p></article>
+<article><h3>02　Conectar o agente</h3><p>No cliente MCP, adicione um servidor remoto com transporte Streamable HTTP e suporte a cabeçalhos personalizados. Substitua o endereço pelo domínio do seu Worker, preservando <code>/mcp</code>.</p>
+<div class="row"><b>Endereço do servidor</b><button data-copy="url">Copiar</button></div><pre id="url">https://SEU-WORKER.SUA-CONTA.workers.dev/mcp</pre>
+<div class="row"><b>Cabeçalho HTTP</b><button data-copy="header">Copiar</button></div><pre id="header">Authorization: Bearer SEU_TOKEN</pre>
+<p>Substitua SEU_TOKEN somente no cliente, usando o segredo da sua instância. Clientes que exigem OAuth precisam de uma adaptação. Esta versão aceita POST com respostas JSON.</p></article>
+<article><h3>03　Testar as ferramentas</h3><p>Depois de conectar, confira se aparecem as ferramentas <code>buscar</code> e <code>ler</code>. A primeira retorna IDs e a segunda abre o Markdown, os links e as referências inversas.</p>
+<div class="row"><b>Mensagem para o agente</b><button data-copy="prompt">Copiar</button></div>
+<pre id="prompt">Busque o NCM 3815.12.10 no FiscalBR. Leia o primeiro documento e siga o link até a fonte. Informe se os dados já foram validados.</pre>
+<p>Resultado esperado na demonstração: Catalisadores → Fontes oficiais → Portal Único Siscomex. Os documentos são exemplos sem validação fiscal.</p>
+<div class="tools"><button id="try">Pesquisar na base local</button></div></article>
+<article><h3>Referência das ferramentas</h3><div class="row"><code>buscar</code><button data-copy="bq">Copiar argumentos</button></div><pre id="bq">{"q":"3815.12.10"}</pre><div class="row"><code>ler</code><button data-copy="lq">Copiar argumentos</button></div><pre id="lq">{"q":"catalisadores"}</pre>
+<p><b>401</b> · Confira o prefixo Bearer e o segredo. <br><b>503</b> · Confira se MCP_TOKEN tem pelo menos 32 caracteres no Worker. <br><b>405</b> · O endpoint aceita POST. Abrir a URL diretamente no navegador envia GET.</p></article>
+<a class="action" href="#consulta">← Voltar à consulta</a></section>
+<script>
+const db=/*DATA*/null
+const $=s=>document.querySelector(s),fmt=n=>n.toLocaleString('pt-BR')
+const el=(p,t,v='',c='')=>{let n=document.createElement(t);n.className=c;n.textContent=v;p.append(n);return n}
+const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/(\d)\.(?=\d)/g,'$1')
+const categories=['Perfil','ICMS-ST','Regras','Benefícios','NCM','CEST','TIPI','cClassTrib','PIS/COFINS','Fontes','UF'].filter(k=>db.rows.some(x=>x[0]===k))
+let uf='BR',cat='',query='',page=0,results=[],selected
+const index=db.rows.map(r=>norm([r[0],r[1],r[2],r[3],...r[7]].join(' ')))
+const opts=Object.entries({BR:'Brasil',...db.states})
+for(const [id,name] of opts){
+ let b=el($('#states'),'button',id);b.title=name;b.setAttribute('aria-label',name)
+ b.onclick=()=>{uf=id;cat='';refresh()}
+}
+function refresh(){
+ page=0
+ Array.from($('#states').children).forEach((b,i)=>b.className=opts[i][0]===uf?'sel':'')
+ const q=norm(query).trim(),terms=q.split(/\s+/)
+ const filtered=db.rows.filter((r,i)=>(uf==='BR'||r[1]===uf||r[1]==='BR')&&
+ (terms.every(t=>index[i].includes(t))||(/^\d{8}$/.test(q)&&r[7].some(k=>k&&q.startsWith(norm(k))))))
+ const cats=$('#cats');cats.replaceChildren()
+ for(const k of ['',...categories]){
+  let count=k?filtered.filter(x=>x[0]===k).length:filtered.length
+  let b=el(cats,'button',(k||'Tudo')+' '+fmt(count),cat===k?'sel':'');b.onclick=()=>{cat=k;refresh()}
+ }
+ results=filtered.filter(r=>!cat||r[0]===cat)
+ const rank=r=>(r[1]===uf&&uf!=='BR'?0:20)+(uf==='BR'&&!q&&r[0]==='Perfil'&&r[1]==='BR'?5:0)+(q&&norm(r[2])===q?-100:0)+categories.indexOf(r[0])
+ results.sort((a,b)=>rank(a)-rank(b))
+ $('#status').textContent=(db.states[uf]||'Brasil')+' · '+fmt(results.length)+' registros'+(uf==='BR'?'':' incluindo nacionais')
+ selected=results[0];render()
+}
+function detail(box,data){
+ for(const [key,v] of Object.entries(data||{})){
+  if(v==null||v===''||key==='searchText')continue
+  const label=key.replace(/([a-z])([A-Z])/g,'$1 $2').replace(/^./,s=>s.toUpperCase())
+  if(typeof v==='object'){
+   if(!Object.keys(v).length)continue
+   const d=el(box,'details');el(d,'summary',label);d.ontoggle=()=>{if(d.open&&d.children.length===1)detail(d,v)}
+  }else{
+   const line=el(box,'section');el(line,'small',label);el(line,'div',typeof v==='boolean'?(v?'Sim':'Não'):v)
+  }
+ }
+}
+function render(){
+ let list=$('#list'),rec=$('#record');list.replaceChildren();rec.replaceChildren()
+ const pager=el(list,'div','','pager'),last=Math.max(0,Math.ceil(results.length/12)-1)
+ const step=i=>{page+=i;selected=results[page*12];render();list.scrollIntoView()}
+ const prev=el(pager,'button','← Anterior');prev.disabled=!page;prev.onclick=()=>step(-1)
+ el(pager,'span',(page+1)+' / '+(last+1))
+ const next=el(pager,'button','Próxima →');next.disabled=page>=last;next.onclick=()=>step(1)
+ for(const r of results.slice(page*12,page*12+12)){
+  const b=el(list,'button','','item'+(r===selected?' chosen':''))
+  el(b,'small',r.slice(0,3).join('  ·  '));el(b,'div',r[3])
+  b.onclick=()=>{selected=r;render();if(innerWidth<=740)rec.scrollIntoView()}
+ }
+ if(!selected){el(rec,'h3','Nenhum resultado');el(rec,'button','Limpar filtros','action').onclick=()=>{uf='BR';search('')};return}
+ const [kind,state,code,title,url,date,extra]=selected
+ el(rec,'span',kind+' · '+state,'tag');el(rec,'h2',code);el(rec,'p',title)
+ el(rec,'small',date?'Referência da base · '+date:'Conferir vigência na fonte')
+ if(/^https?:\/\//i.test(url)){const a=el(rec,'a','Abrir fonte ↗','action');a.href=url;a.target='_blank';a.rel='noopener'}
+ if(kind==='NCM'&&norm(code).length===8)el(rec,'button','Relacionar pelo NCM','action').onclick=()=>search(code)
+ detail(rec,extra)
+}
+function search(s){$('input').value=query=s.trim();cat='';refresh()}
+$('form').onsubmit=e=>{e.preventDefault();search($('input').value)}
+$('input').onsearch=()=>search($('input').value)
+document.querySelectorAll('.hints button').forEach(b=>b.onclick=()=>search(b.textContent))
+for(let i=0;i<42;i++){
+ const line=document.createElementNS('http://www.w3.org/2000/svg','path')
+ line.setAttribute('d',`M0 ${400-i*4} C 295 ${440-i*10}, 330 ${-115+i*10}, 620 ${80+i*5}`)
+ $('#waves').append(line)
+}
+function tabChange(){
+ const guide=location.hash==='#mcp'
+ document.body.classList.toggle('guide',guide)
+ $('#guidetab').classList.toggle('active',guide)
+ $('#querytab').classList.toggle('active',!guide)
+ window.scrollTo(0,0)
+}
+window.addEventListener('hashchange',tabChange)
+tabChange()
+$('#try').onclick=()=>{location.hash='consulta';search('3815.12.10')}
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{
+ const el=document.getElementById(b.dataset.copy),label=b.textContent
+ try{await navigator.clipboard.writeText(el.textContent);b.textContent='Copiado'}catch{let r=document.createRange();r.selectNodeContents(el);getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Selecionado'}
+ setTimeout(()=>b.textContent=label,1600)
+})
+refresh()
+</script></html>

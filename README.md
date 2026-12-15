@@ -2,6 +2,12 @@
 
 Base de conhecimento fiscal brasileira para agentes de IA. Markdown interligado, pesquisa indexada e MCP.
 
+## Catálogo local com dados públicos
+
+[Gerar a base, atualizar as fontes e conectar o MCP local](scripts/README.md). O coletor processa NCM, TIPI, cClassTrib e as 27 UFs. Regras estaduais exigem curadoria adicional. O catálogo funciona offline com Bun e não depende de banco de dados.
+
+## Worker de demonstração
+
 **Protótipo 0.1.0** · Dois documentos de demonstração. Sem validação de vigência, cobertura nacional ou cálculo fiscal. Não use para decisões tributárias.
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/andreunix/fiscal-br-mcp)
