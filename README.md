@@ -1,5 +1,7 @@
 # FiscalBR MCP
 
+**Português** · [English](README.en.md) · [Guia de contribuição](CONTRIBUTING.md) · [Segurança](SECURITY.md) · [Versões](CHANGELOG.md)
+
 Base de conhecimento fiscal brasileira para agentes de IA. Markdown interligado, pesquisa indexada e MCP.
 
 ## Catálogo local com dados públicos
@@ -31,7 +33,9 @@ Adicione arquivos em docs com nomes em minúsculas, números e hífens. Use link
 
 O exemplo dispensa D1 e R2. Para bases maiores, planeje dividir o índice por UF e armazenar os documentos em R2. Cada cópia tem seus próprios custos e exige atualização independente. Não inclua dados pessoais ou segredos na base pública.
 
-Licença de distribuição pendente de escolha pelo mantenedor.
+## Licença e dados
+
+O código original está sob a [licença MIT](LICENSE). Consulte [Fontes e condições de uso dos dados](DATA.md) antes de redistribuir um catálogo gerado. Os dados de terceiros mantêm suas próprias condições.
 
 ## Teste no agente
 
@@ -40,3 +44,4 @@ Licença de distribuição pendente de escolha pelo mantenedor.
 O resultado de exemplo é Catalisadores → Fontes oficiais → Portal Único Siscomex. Os registros não têm validação fiscal.
 
 Se receber HTTP 401, confira o cabeçalho Bearer. Para 503, confira se o segredo possui pelo menos 32 caracteres. Abrir /mcp no navegador envia GET e pode devolver 405 porque o servidor aceita POST.
+
